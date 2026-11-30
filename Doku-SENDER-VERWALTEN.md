@@ -2,7 +2,7 @@
 
 # Sender verwalten
 
-Alle Sender der App stehen in einer Datei: [`config/stations.yaml`](https://github.com/VectoDE/linefm-radio-app/blob/main/config/stations.yaml). Hier steht, wie du Sender hinzufügst, entfernst, umbenennst und umsortierst. Programmierkenntnisse brauchst du dafür nicht. Oben in der Datei ist jedes Feld noch einmal als Kommentar erklärt.
+Alle Sender der App stehen in einer Datei: [`config/stations.yaml`](../config/stations.yaml). Hier steht, wie du Sender hinzufügst, entfernst, umbenennst und umsortierst. Programmierkenntnisse brauchst du dafür nicht. Oben in der Datei ist jedes Feld noch einmal als Kommentar erklärt.
 
 ## So sieht ein Sender aus
 

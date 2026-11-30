@@ -2,7 +2,7 @@
 
 # Konfiguration
 
-Alle Einstellungen, die beim Bauen der App festgelegt werden, liegen im Ordner [`config/`](https://github.com/VectoDE/linefm-radio-app/tree/main/config). Jedes Thema hat eine eigene Datei im Format YAML. Über jedem Schlüssel steht ein Kommentar: was er bedeutet, ob er Pflicht oder optional ist, welche Werte bzw. welches Format erlaubt sind, der Standardwert und ein Beispiel.
+Alle Einstellungen, die beim Bauen der App festgelegt werden, liegen im Ordner [`config/`](../config/). Jedes Thema hat eine eigene Datei im Format YAML. Über jedem Schlüssel steht ein Kommentar: was er bedeutet, ob er Pflicht oder optional ist, welche Werte bzw. welches Format erlaubt sind, der Standardwert und ein Beispiel.
 
 ## Grundregel
 
