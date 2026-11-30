@@ -85,7 +85,7 @@ Der Einwilligungsdialog erscheint beim ersten Start, wenn Telemetrie konfigurier
 |---|---|---|
 | Werbe-ID verwendet? | **Nein** | Berechtigung `AD_ID` ist im Manifest entfernt. |
 | Enthält die App Werbung? | **Nein** | |
-| Datenschutzerklärung (URL) | `https://app.linefm.de/datenschutz/` | Die Seite muss erreichbar sein, bevor die App eingereicht wird. Sie ist noch ein Entwurf mit offenen Platzhaltern (siehe [FREIGABE-CHECKLISTE.md](Doku-FREIGABE-CHECKLISTE)). |
+| Datenschutzerklärung (URL) | `https://app.linefm.de/privacy/` | Die Seite muss erreichbar sein, bevor die App eingereicht wird. Sie ist noch ein Entwurf mit offenen Platzhaltern (siehe [FREIGABE-CHECKLISTE.md](Doku-FREIGABE-CHECKLISTE)). |
 | Zielgruppe | Kein Angebot für Kinder, Altersgruppe 18+ oder 13+ nach Wahl des Betreibers **[Anwalt]** | Lieder können Kraftausdrücke enthalten (Hinweis in den Store-Texten). Die Zielgruppen-Angabe löst bei unter 13 Jahren zusätzliche Pflichten (Families Policy) aus. |
 
 ## 4. App Store: App-Datenschutz
@@ -97,7 +97,7 @@ Pfad: App Store Connect > App > App-Datenschutz. Die Angaben müssen zu `ios/Run
 | Frage | Antwort | Grund |
 |---|---|---|
 | Erfassen Sie oder Ihre Drittanbieter-Partner Daten aus dieser App? | Fall A: **Nein** ("Data Not Collected"). Fall B: **Ja**. | Apple zählt Daten nur als erfasst, wenn sie das Gerät verlassen **und** länger als zur Bearbeitung der Anfrage nötig zugänglich bleiben. |
-| Datenschutzerklärung (URL) | `https://app.linefm.de/datenschutz/` | Pflicht. |
+| Datenschutzerklärung (URL) | `https://app.linefm.de/privacy/` | Pflicht. |
 | Datenschutzoptionen (URL) | leer lassen | Optional. Es gibt keine Konto-Seite. Der Widerruf steht in der App unter Einstellungen. |
 
 ### 4.2 Datentypen (nur Fall B)
