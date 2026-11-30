@@ -2,7 +2,7 @@
 
 # Hosting: Netlify und Vercel
 
-Überblick und Cache-Regeln: [hosting-uebersicht.md](Doku-hosting-uebersicht).
+Überblick und Cache-Regeln: [hosting-overview.md](Doku-hosting-overview).
 
 Beide Ziele liefern die statische Web-Variante aus dem Ordner `build/web` aus. `netlify.toml` und `vercel.json` liegen im Repo-Wurzelverzeichnis und tragen denselben Header-Satz und dieselbe Cache-Tabelle wie `deploy/cloudflare/_headers`. Der Workflow `hosting-headers.yml` schlägt fehl, sobald eine der Dateien abweicht (lokal: `bash tool/check_hosting_config.sh --static`).
 
@@ -53,7 +53,7 @@ Stand: Die Header-Gleichheit prüft die CI statisch, das Rendern der Kopien deck
 
 ## English
 
-Both targets serve the static web build from `build/web`. `netlify.toml` and `vercel.json` sit in the repository root and carry the same header set and cache table as `deploy/cloudflare/_headers`. The workflow `hosting-headers.yml` fails as soon as one of them drifts (locally: `bash tool/check_hosting_config.sh --static`). Overview: [hosting-uebersicht.md](Doku-hosting-uebersicht) (German).
+Both targets serve the static web build from `build/web`. `netlify.toml` and `vercel.json` sit in the repository root and carry the same header set and cache table as `deploy/cloudflare/_headers`. The workflow `hosting-headers.yml` fails as soon as one of them drifts (locally: `bash tool/check_hosting_config.sh --static`). Overview: [hosting-overview.md](Doku-hosting-overview) (German).
 
 ### Render the configuration
 

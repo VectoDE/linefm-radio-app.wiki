@@ -2,7 +2,7 @@
 
 # Build and run (English): macOS first launch
 
-This page is the English counterpart of the macOS passage in [BAUEN-UND-STARTEN.md](Doku-BAUEN-UND-STARTEN). The German guide is the complete version; this page covers the macOS first launch, including the CI screenshots.
+This page is the English counterpart of the macOS passage in [BUILD-AND-RUN.md](Doku-BUILD-AND-RUN). The German guide is the complete version; this page covers the macOS first launch, including the CI screenshots.
 
 ## macOS
 

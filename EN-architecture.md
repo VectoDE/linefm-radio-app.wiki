@@ -2,7 +2,7 @@
 
 # Architecture
 
-Short version of the layers. The folder list, the providers and the steps for a new feature are in [Development](Doku-ENTWICKLUNG#architektur-im-überblick) (German).
+Short version of the layers. The folder list, the providers and the steps for a new feature are in [Development](Doku-DEVELOPMENT#architektur-im-überblick) (German).
 
 ## Layers
 
@@ -45,7 +45,7 @@ flowchart LR
     App -.->|only after consent| T[Umami, GlitchTip or Sentry, Firebase, Google Analytics]
 ```
 
-There is no backend of our own and there are no accounts ([ADR 0001](ADR-0001-kein-backend-keine-konten), German). Favorites, history and settings stay on the device.
+There is no backend of our own and there are no accounts ([ADR 0001](ADR-0001-no-backend-no-accounts), German). Favorites, history and settings stay on the device.
 
 ## Platforms
 

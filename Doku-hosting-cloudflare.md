@@ -2,7 +2,7 @@
 
 # Hosting auf Cloudflare Pages
 
-Überblick und Cache-Regeln: [hosting-uebersicht.md](Doku-hosting-uebersicht).
+Überblick und Cache-Regeln: [hosting-overview.md](Doku-hosting-overview).
 
 ## Dateien
 

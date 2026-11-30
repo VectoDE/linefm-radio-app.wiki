@@ -2,7 +2,7 @@
 
 # Release flow
 
-From a change to the download. Checking the files: [Verify release files](Doku-RELEASE-VERIFIZIEREN) (German). Store flows in detail: [Store pipelines](Doku-stores-pipelines) (German).
+From a change to the download. Checking the files: [Verify release files](Doku-RELEASE-VERIFICATION) (German). Store flows in detail: [Store pipelines](Doku-stores-pipelines) (German).
 
 ```mermaid
 flowchart LR

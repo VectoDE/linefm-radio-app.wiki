@@ -2,7 +2,7 @@
 
 # Hosting: GitHub Pages
 
-Überblick und Cache-Regeln: [hosting-uebersicht.md](Doku-hosting-uebersicht).
+Überblick und Cache-Regeln: [hosting-overview.md](Doku-hosting-overview).
 
 GitHub Pages ist das öffentliche Messziel, solange `app.linefm.de` nicht live ist. Es ist kein Ersatz für den Produktivbetrieb: Pages erlaubt keine eigenen HTTP-Header.
 
@@ -28,17 +28,17 @@ Pages liest weder `_headers` noch `.htaccess` noch `netlify.toml` noch eine Serv
 
 Eine CSP über ein `<meta>`-Tag ist möglich, würde aber `frame-ancestors` und weitere Direktiven nicht erzwingen und ist hier nicht eingebaut. Sicherheitsbewertungen (Mozilla Observatory und ähnliche) fallen auf Pages darum schlechter aus als auf nginx, Traefik, Cloudflare oder Plesk. Das ist eine Grenze der Plattform, kein Fehler der App.
 
-Pages schreibt `index.html` nicht um, die Regel „HTML nicht umschreiben“ (CSP-Hash, siehe [hosting-uebersicht.md](Doku-hosting-uebersicht)) ist hier also erfüllt. Ohne Header-CSP hat sie auf Pages aber keine Wirkung.
+Pages schreibt `index.html` nicht um, die Regel „HTML nicht umschreiben“ (CSP-Hash, siehe [hosting-overview.md](Doku-hosting-overview)) ist hier also erfüllt. Ohne Header-CSP hat sie auf Pages aber keine Wirkung.
 
 ## Wofür Pages taugt
 
-Vorschau und Messung (Lighthouse, PageSpeed, Seobility, WebsiteScorer). Für den Betrieb unter `app.linefm.de` ein Ziel mit Headern wählen: [hosting-uebersicht.md](Doku-hosting-uebersicht).
+Vorschau und Messung (Lighthouse, PageSpeed, Seobility, WebsiteScorer). Für den Betrieb unter `app.linefm.de` ein Ziel mit Headern wählen: [hosting-overview.md](Doku-hosting-overview).
 
 ---
 
 ## English
 
-GitHub Pages is the public measurement target while `app.linefm.de` is not live. It is not a replacement for production, because Pages does not allow custom HTTP headers. Overview and cache rules: [hosting-uebersicht.md](Doku-hosting-uebersicht) (German).
+GitHub Pages is the public measurement target while `app.linefm.de` is not live. It is not a replacement for production, because Pages does not allow custom HTTP headers. Overview and cache rules: [hosting-overview.md](Doku-hosting-overview) (German).
 
 ### Set up (once)
 

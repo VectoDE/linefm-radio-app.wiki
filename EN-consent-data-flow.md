@@ -2,7 +2,7 @@
 
 # Consent data flow
 
-Statistics and crash reports are optional and active only with consent. Configuration and hosting: [Telemetry](Doku-telemetry) (German). Decision: [ADR 0006](ADR-0006-telemetrie-austauschbar-mit-einwilligung) (German).
+Statistics and crash reports are optional and active only with consent. Configuration and hosting: [Telemetry](Doku-telemetry) (German). Decision: [ADR 0006](ADR-0006-swappable-telemetry-with-consent) (German).
 
 ```mermaid
 flowchart TD

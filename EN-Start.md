@@ -9,9 +9,9 @@ German version: [docs/de](DE-Start). The files in `docs/` are the source. This d
 | I am ... | I want to ... | Start |
 |---|---|---|
 | A listener | use the app | [README, For listeners](https://github.com/VectoDE/linefm-radio-app/blob/main/README.en.md#for-listeners), [Accessibility](https://github.com/VectoDE/linefm-radio-app/blob/main/.github/ACCESSIBILITY.md) |
-| The operator (LineFM Studios) | set up accounts, approve, ship | [Setup](Doku-EINRICHTUNG) (German), [Release checklist](Doku-FREIGABE-CHECKLISTE) (German), [Build and run](Doku-BAUEN-UND-STARTEN) (German) |
-| A developer or admin | build, test, extend, host | [Development](Doku-ENTWICKLUNG) (German), [Architecture](EN-architecture), [Hosting](Doku-hosting-uebersicht) (German) |
-| Press, partner station, auditor | state, privacy, verifiability | [Consent data flow](EN-consent-data-flow), [Verify a release](Doku-RELEASE-VERIFIZIEREN) (German), [Standards and compliance](https://github.com/VectoDE/linefm-radio-app/blob/main/README.en.md#standards-and-compliance) |
+| The operator (LineFM Studios) | set up accounts, approve, ship | [Setup](Doku-SETUP) (German), [Release checklist](Doku-RELEASE-CHECKLIST) (German), [Build and run](Doku-BUILD-AND-RUN) (German) |
+| A developer or admin | build, test, extend, host | [Development](Doku-DEVELOPMENT) (German), [Architecture](EN-architecture), [Hosting](Doku-hosting-overview) (German) |
+| Press, partner station, auditor | state, privacy, verifiability | [Consent data flow](EN-consent-data-flow), [Verify a release](Doku-RELEASE-VERIFICATION) (German), [Standards and compliance](https://github.com/VectoDE/linefm-radio-app/blob/main/README.en.md#standards-and-compliance) |
 
 ## Structure
 
@@ -31,14 +31,14 @@ flowchart LR
 
 | Module | Content | Documents |
 |---|---|---|
-| Users | Features, accessibility | [README](https://github.com/VectoDE/linefm-radio-app/blob/main/README.en.md), [ACCESSIBILITY.md](https://github.com/VectoDE/linefm-radio-app/blob/main/.github/ACCESSIBILITY.md), [Accessibility statement](Doku-BARRIEREFREIHEIT) (German) |
-| Operators | Accounts, configuration, build, stores, approval | [Setup](Doku-EINRICHTUNG), [Configuration](Doku-KONFIGURATION), [Manage stations](Doku-SENDER-VERWALTEN), [Build and run](Doku-BAUEN-UND-STARTEN), [Store pipelines](Doku-stores-pipelines), [Secrets](Doku-secrets) (all German) |
-| Development | Structure, tests, platforms | [Development](Doku-ENTWICKLUNG), [Architecture](EN-architecture), [Performance](Doku-PERFORMANCE), [Device tests](Doku-GERAETETESTS) |
-| Operations | Hosting, monitoring, emergencies | [Hosting](Doku-hosting-uebersicht), [CI and releases](Doku-CI#english), [Telemetry](Doku-telemetry) (German) |
-| Security | Verifying releases | [Verify a release](Doku-RELEASE-VERIFIZIEREN) (German), [Desktop updater](EN-desktop-updater), [SECURITY.md](https://github.com/VectoDE/linefm-radio-app/blob/main/SECURITY.md) |
-| Legal | Privacy, licenses, store disclosures | [Record of processing](Doku-VERARBEITUNGSVERZEICHNIS), [Store privacy disclosures](Doku-STORE-DATENSCHUTZANGABEN), [Third-party licenses](Doku-LIZENZEN-DRITTE), [Material for the lawyer](Doku-ANWALT-UNTERLAGEN) (all German) |
-| Reference | Store policies, competition | [Store policies](Doku-STORE-POLICIES) (English), [Store texts](Doku-STORE-TEXTE), [Competition](Doku-WETTBEWERB) (German) |
+| Users | Features, accessibility | [README](https://github.com/VectoDE/linefm-radio-app/blob/main/README.en.md), [ACCESSIBILITY.md](https://github.com/VectoDE/linefm-radio-app/blob/main/.github/ACCESSIBILITY.md), [Accessibility statement](Doku-ACCESSIBILITY) (German) |
+| Operators | Accounts, configuration, build, stores, approval | [Setup](Doku-SETUP), [Configuration](Doku-CONFIGURATION), [Manage stations](Doku-MANAGING-STATIONS), [Build and run](Doku-BUILD-AND-RUN), [Store pipelines](Doku-stores-pipelines), [Secrets](Doku-secrets) (all German) |
+| Development | Structure, tests, platforms | [Development](Doku-DEVELOPMENT), [Architecture](EN-architecture), [Performance](Doku-PERFORMANCE), [Device tests](Doku-DEVICE-TESTS) |
+| Operations | Hosting, monitoring, emergencies | [Hosting](Doku-hosting-overview), [CI and releases](Doku-CI#english), [Telemetry](Doku-telemetry) (German) |
+| Security | Verifying releases | [Verify a release](Doku-RELEASE-VERIFICATION) (German), [Desktop updater](EN-desktop-updater), [SECURITY.md](https://github.com/VectoDE/linefm-radio-app/blob/main/SECURITY.md) |
+| Legal | Privacy, licenses, store disclosures | [Record of processing](Doku-RECORDS-OF-PROCESSING), [Store privacy disclosures](Doku-STORE-PRIVACY-DISCLOSURES), [Third-party licenses](Doku-THIRD-PARTY-LICENSES), [Material for the lawyer](Doku-LAWYER-BRIEFING) (all German) |
+| Reference | Store policies, competition | [Store policies](Doku-STORE-POLICIES) (English), [Store texts](Doku-STORE-LISTINGS), [Competition](Doku-COMPETITORS) (German) |
 | Decisions | ADRs | [Index](ADR-Start) (German) |
 | New in this directory | Flows and terms | [Architecture](EN-architecture), [Consent data flow](EN-consent-data-flow), [Release flow](EN-release-flow), [Glossary](EN-glossary) |
 
-Operations documents (runbook, incident, threat model) live in `docs/betrieb/` and are filed in a separate step. What is still missing is listed in the [inventory](EN-inventory).
+Operations documents (runbook, incident, threat model) live in `docs/operations/` and are filed in a separate step. What is still missing is listed in the [inventory](EN-inventory).
