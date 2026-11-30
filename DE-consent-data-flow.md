@@ -26,4 +26,4 @@ flowchart TD
 
 ## Was nach Einwilligung gesendet wird
 
-Ereignisse wie App-Start, Bildschirmaufrufe, Wiedergabe mit Sender und grober Hörzeit, Favoriten, Teilen, Export und Stream-Fehler. Die IP-Adresse geht technisch immer mit. Die vollständige Liste und die Hinweise zum Server-Log stehen in [Telemetrie](Doku-telemetry). Im Web kommt optional Google Analytics hinzu, mit gesonderter Einwilligung.
+Ereignisse wie App-Start, Bildschirmaufrufe, Wiedergabe mit Sender und grober Hörzeit, Favoriten, Teilen, Export und Stream-Fehler. Die IP-Adresse geht technisch immer mit. Die vollständige Liste und die Hinweise zum Server-Log stehen in [Telemetrie](Doku-telemetry). Im Web kommt optional Google Analytics hinzu, mit gesonderter Einwilligung. Dasselbe gilt für das Trustpilot-Bewertungs-Widget, aber nur, wenn `config/trustpilot.yaml` ein Profil und die Widget-Kennungen nennt ([Konfiguration, Trustpilot](Doku-CONFIGURATION#trustpilot)); ohne diese Datei wird zu Trustpilot nichts gebaut und nichts gefragt.

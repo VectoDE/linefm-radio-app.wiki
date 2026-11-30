@@ -11,18 +11,21 @@ Deutsch und English. Quelle aller Seiten ist der Ordner `docs/` im [Repository](
 - [Glossar](DE-glossary)
 - [Bestandsaufnahme der Dokumentation](DE-inventory)
 - [Release-Fluss](DE-release-flow)
+- [Vorschaubilder der Webseiten](DE-web-images)
 
 ## English
 
 - [Documentation: English](EN-Start)
 - [Architecture](EN-architecture)
 - [Build and run (English): macOS first launch](EN-build-and-run)
+- [Configuration: Trustpilot](EN-configuration)
 - [Consent data flow](EN-consent-data-flow)
 - [Desktop updater and new web version notice](EN-desktop-updater)
 - [Glossary](EN-glossary)
 - [Documentation inventory](EN-inventory)
 - [Release flow](EN-release-flow)
 - [Setup guide for LineFM Studios (English)](EN-setup-guide)
+- [Web share images](EN-web-images)
 
 ## Entscheidungen (ADR)
 
