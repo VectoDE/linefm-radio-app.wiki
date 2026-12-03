@@ -39,6 +39,6 @@ flowchart LR
 | Legal | Privacy, licenses, store disclosures | [Record of processing](Doku-RECORDS-OF-PROCESSING), [Store privacy disclosures](Doku-STORE-PRIVACY-DISCLOSURES), [Third-party licenses](Doku-THIRD-PARTY-LICENSES), [Material for the lawyer](Doku-LAWYER-BRIEFING) (all German) |
 | Reference | Store policies, competition | [Store policies](Doku-STORE-POLICIES) (English), [Store texts](Doku-STORE-LISTINGS), [Competition](Doku-COMPETITORS) (German) |
 | Decisions | ADRs | [Index](ADR-Start) (German) |
-| New in this directory | Flows and terms | [Architecture](EN-architecture), [Consent data flow](EN-consent-data-flow), [Configuration: Trustpilot](EN-configuration), [Release flow](EN-release-flow), [Web share images](EN-web-images), [Glossary](EN-glossary), [Screenshot mode](EN-screenshot-mode) |
+| New in this directory | Flows and terms | [Architecture](EN-architecture), [Consent data flow](EN-consent-data-flow), [Configuration: Trustpilot](EN-configuration), [Release flow](EN-release-flow), [Web share images](EN-web-images), [Glossary](EN-glossary), [Screenshot mode](EN-screenshot-mode), [Stable playback and alarm](EN-audio-stability) |
 
 Operations documents (runbook, incident, threat model) live in `docs/operations/` and are filed in a separate step. What is still missing is listed in the [inventory](EN-inventory).

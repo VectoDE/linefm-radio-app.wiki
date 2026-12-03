@@ -4,6 +4,7 @@
 
 - [Dokumentation: Deutsch](DE-Start)
 - [Architektur](DE-architecture)
+- [Stabile Wiedergabe und Wecker](DE-audio-stability)
 - [Datenfluss der Einwilligung](DE-consent-data-flow)
 - [Desktop-Updater und Hinweis auf neue Web-Versionen](DE-desktop-updater)
 - [Glossar](DE-glossary)
@@ -16,6 +17,7 @@
 
 - [Documentation: English](EN-Start)
 - [Architecture](EN-architecture)
+- [Stable playback and alarm](EN-audio-stability)
 - [Build and run (English): macOS first launch](EN-build-and-run)
 - [Configuration: Trustpilot](EN-configuration)
 - [Consent data flow](EN-consent-data-flow)
