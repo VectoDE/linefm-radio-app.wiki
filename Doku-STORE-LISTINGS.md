@@ -19,6 +19,8 @@ Regeln, an die sich die Texte halten:
 
 ## Google Play
 
+Mindestversion: Android 10 (API 29). Google Play liest sie aus dem App-Paket und zeigt sie selbst an, die Texte unten nennen sie deshalb nicht.
+
 ### Deutsch
 
 **Titel** (12 von 30 Zeichen)
