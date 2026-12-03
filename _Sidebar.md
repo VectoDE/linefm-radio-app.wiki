@@ -9,6 +9,7 @@
 - [Glossar](DE-glossary)
 - [Bestandsaufnahme der Dokumentation](DE-inventory)
 - [Release-Fluss](DE-release-flow)
+- [Screenshot-Modus](DE-screenshot-mode)
 - [Vorschaubilder der Webseiten](DE-web-images)
 
 **English**
@@ -22,6 +23,7 @@
 - [Glossary](EN-glossary)
 - [Documentation inventory](EN-inventory)
 - [Release flow](EN-release-flow)
+- [Screenshot mode](EN-screenshot-mode)
 - [Setup guide for LineFM Studios (English)](EN-setup-guide)
 - [Web share images](EN-web-images)
 
