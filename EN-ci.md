@@ -111,6 +111,7 @@ flowchart LR
   t_schedule --> wf_itest_linux["Linux integration test / itest-linux.yml"]
   t_schedule --> wf_itest_windows["Windows integration test / itest-windows.yml"]
   t_schedule --> wf_load["Load test / load.yml"]
+  t_schedule --> wf_observatory["HTTP Observatory / observatory.yml"]
   t_schedule --> wf_performance["Performance / performance.yml"]
   t_schedule --> wf_release["Release / release.yml"]
   t_schedule --> wf_repo_settings["Repository settings / repo-settings.yml"]
@@ -138,6 +139,7 @@ flowchart LR
   t_dispatch --> wf_itest_linux["Linux integration test / itest-linux.yml"]
   t_dispatch --> wf_itest_windows["Windows integration test / itest-windows.yml"]
   t_dispatch --> wf_load["Load test / load.yml"]
+  t_dispatch --> wf_observatory["HTTP Observatory / observatory.yml"]
   t_dispatch --> wf_pages["Pages / pages.yml"]
   t_dispatch --> wf_performance["Performance / performance.yml"]
   t_dispatch --> wf_release["Release / release.yml"]
@@ -419,6 +421,17 @@ flowchart LR
   j_k6["k6 (web build on localhost)"]
   j_log_gate{{"Log gate"}}
   j_k6 -.-> j_log_gate
+  classDef gate fill:#fde68a,stroke:#b45309,color:#1f2937
+  class j_log_gate gate
+```
+
+#### HTTP Observatory (`observatory.yml`)
+
+```mermaid
+flowchart LR
+  j_scan["Observatory grade"]
+  j_log_gate{{"Log gate"}}
+  j_scan -.-> j_log_gate
   classDef gate fill:#fde68a,stroke:#b45309,color:#1f2937
   class j_log_gate gate
 ```

@@ -40,6 +40,6 @@ flowchart LR
 | Referenz | Store-Richtlinien, Wettbewerb | [Store-Richtlinien](Doku-STORE-POLICIES.de), [Store-Texte](Doku-STORE-LISTINGS), [Wettbewerb](Doku-COMPETITORS) |
 | Entscheidungen | ADRs | [Übersicht](ADR-Start) |
 | Hilfe | Fragen und Plattformen | [FAQ](DE-faq), [Plattformen](DE-platforms), [Konfigurationsreferenz](DE-config-reference) |
-| Neu in diesem Verzeichnis | Abläufe und Begriffe | [Architektur](DE-architecture), [Datenfluss der Einwilligung](DE-consent-data-flow), [Release-Fluss](DE-release-flow), [Vorschaubilder der Webseiten](DE-web-images), [Screenshots](DE-screenshots), [Webqualität](DE-web-quality), [Glossar](DE-glossary), [Screenshot-Modus](DE-screenshot-mode), [Stabile Wiedergabe und Wecker](DE-audio-stability), [Android TV](DE-android-tv) |
+| Neu in diesem Verzeichnis | Abläufe und Begriffe | [Architektur](DE-architecture), [Datenfluss der Einwilligung](DE-consent-data-flow), [Release-Fluss](DE-release-flow), [Vorschaubilder der Webseiten](DE-web-images), [Glossar](DE-glossary), [Screenshot-Modus](DE-screenshot-mode), [Wiedergabe-Oberflächen](DE-playback-surfaces), [Screenshots](DE-screenshots), [Webqualität](DE-web-quality), [Stabile Wiedergabe und Wecker](DE-audio-stability), [Android TV](DE-android-tv) |
 
 Betriebsdokumente (Runbook, Vorfall, Bedrohungsmodell) liegen unter `docs/operations/` und werden in einem eigenen Schritt eingeordnet. Was noch fehlt, steht in der [Bestandsaufnahme](DE-inventory).
