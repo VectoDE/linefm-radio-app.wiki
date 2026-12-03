@@ -10,7 +10,7 @@ GitHub Pages ist das öffentliche Messziel, solange `app.linefm.de` nicht live i
 
 1. Im Repository: Settings > Pages > Source: **GitHub Actions**.
 2. Der Workflow `.github/workflows/pages.yml` baut bei jedem Push auf `main`, der die App berührt, und veröffentlicht unter `https://vectode.github.io/linefm-radio-app/`. Solange Pages nicht aktiv ist, überspringt er den Deploy-Schritt mit Hinweis.
-3. Nach jedem Deploy prüft der Job „Web quality gate“ die Live-URL (Schwellen und Berichte: [PERFORMANCE.md](Doku-PERFORMANCE), Abschnitt „Public web quality checks“).
+3. Nach jedem Deploy prüft der Job „Web quality gate“ die Live-URL (Schwellen und Berichte: [PERFORMANCE.md](EN-performance), Abschnitt „Public web quality checks“).
 
 Der Build läuft mit `--base-href /linefm-radio-app/`, weil die Seite unter einem Unterpfad liegt. Unbekannte Pfade liefert Pages als `404.html`; der Workflow kopiert dafür `index.html` dorthin, damit Deep Links in der App landen.
 
@@ -38,13 +38,13 @@ Vorschau und Messung (Lighthouse, PageSpeed, Seobility, WebsiteScorer). Für den
 
 ## English
 
-GitHub Pages is the public measurement target while `app.linefm.de` is not live. It is not a replacement for production, because Pages does not allow custom HTTP headers. Overview and cache rules: [hosting-overview.md](Doku-hosting-overview) (German).
+GitHub Pages is the public measurement target while `app.linefm.de` is not live. It is not a replacement for production, because Pages does not allow custom HTTP headers. Overview and cache rules: [hosting-overview.md](Doku-hosting-overview).
 
 ### Set up (once)
 
 1. Repository settings > Pages > Source: **GitHub Actions**.
 2. `.github/workflows/pages.yml` builds on every push to `main` that touches the app and publishes to `https://vectode.github.io/linefm-radio-app/`. While Pages is not enabled, the deploy step is skipped with a note.
-3. After each deploy the "Web quality gate" job checks the live URL (thresholds and reports: [PERFORMANCE.md](Doku-PERFORMANCE), section "Public web quality checks").
+3. After each deploy the "Web quality gate" job checks the live URL (thresholds and reports: [PERFORMANCE.md](EN-performance), section "Public web quality checks").
 
 The build uses `--base-href /linefm-radio-app/` because the site lives under a sub path. Pages serves unknown paths as `404.html`; the workflow copies `index.html` there so deep links land in the app.
 

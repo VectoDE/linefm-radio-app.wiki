@@ -53,7 +53,7 @@ Stand: Die Header-Gleichheit prüft die CI statisch, das Rendern der Kopien deck
 
 ## English
 
-Both targets serve the static web build from `build/web`. `netlify.toml` and `vercel.json` sit in the repository root and carry the same header set and cache table as `deploy/cloudflare/_headers`. The workflow `hosting-headers.yml` fails as soon as one of them drifts (locally: `bash tool/check_hosting_config.sh --static`). Overview: [hosting-overview.md](Doku-hosting-overview) (German).
+Both targets serve the static web build from `build/web`. `netlify.toml` and `vercel.json` sit in the repository root and carry the same header set and cache table as `deploy/cloudflare/_headers`. The workflow `hosting-headers.yml` fails as soon as one of them drifts (locally: `bash tool/check_hosting_config.sh --static`). Overview: [hosting-overview.md](Doku-hosting-overview).
 
 ### Render the configuration
 

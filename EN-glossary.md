@@ -4,7 +4,7 @@
 
 | Term | Meaning |
 |---|---|
-| ADR | Architecture decision record: one file per decision, see the [index](ADR-Start) (German) |
+| ADR | Architecture decision record: one file per decision, see the [index](EN-ADR-Start) |
 | ARB | Flutter translation file under `lib/l10n/` |
 | Attestation | Provenance proof for a release file, signed by GitHub |
 | axe-core | Automatic accessibility check, runs in CI against the web version |

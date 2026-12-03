@@ -2,7 +2,7 @@
 
 # Architecture
 
-Short version of the layers. The folder list, the providers and the steps for a new feature are in [Development](Doku-DEVELOPMENT#architektur-im-überblick) (German).
+Short version of the layers. The folder list, the providers and the steps for a new feature are in [Development](EN-development#architecture-overview).
 
 ## Layers
 
@@ -45,7 +45,7 @@ flowchart LR
     App -.->|only after consent| T[Umami, GlitchTip or Sentry, Firebase, Google Analytics]
 ```
 
-There is no backend of our own and there are no accounts ([ADR 0001](ADR-0001-no-backend-no-accounts), German). Favorites, history and settings stay on the device.
+There is no backend of our own and there are no accounts ([ADR 0001](EN-ADR-0001-no-backend-no-accounts)). Favorites, history and settings stay on the device.
 
 ## Platforms
 
@@ -56,4 +56,4 @@ There is no backend of our own and there are no accounts ([ADR 0001](ADR-0001-no
 | Windows, Linux | just_audio with media_kit | tray, mini window, shortcuts; Windows with media controls |
 | Web | just_audio | links with `?station=`, legal pages at `/legal-notice/` and `/privacy/` (the former paths `/impressum/` and `/datenschutz/` redirect with 301) |
 
-Why this audio stack: [ADR 0007](ADR-0007-audio-just-audio-audio-service-media-kit) (German).
+Why this audio stack: [ADR 0007](EN-ADR-0007-audio-just-audio-audio-service-media-kit).
