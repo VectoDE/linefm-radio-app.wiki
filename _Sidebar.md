@@ -3,6 +3,7 @@
 **Deutsch**
 
 - [Dokumentation: Deutsch](DE-Start)
+- [Android TV](DE-android-tv)
 - [Architektur](DE-architecture)
 - [Stabile Wiedergabe und Wecker](DE-audio-stability)
 - [Datenfluss der Einwilligung](DE-consent-data-flow)
@@ -16,6 +17,7 @@
 **English**
 
 - [Documentation: English](EN-Start)
+- [Android TV](EN-android-tv)
 - [Architecture](EN-architecture)
 - [Stable playback and alarm](EN-audio-stability)
 - [Build and run (English): macOS first launch](EN-build-and-run)
