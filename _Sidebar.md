@@ -17,7 +17,9 @@
 - [Release-Fluss](DE-release-flow)
 - [Repository-Einstellungen und Prüfliste je Stapel](DE-repo-settings)
 - [Screenshot-Modus](DE-screenshot-mode)
+- [Screenshots](DE-screenshots)
 - [Vorschaubilder der Webseiten](DE-web-images)
+- [Webqualität: PageSpeed, Seobility, WebsiteScorer](DE-web-quality)
 
 **English**
 
@@ -68,6 +70,7 @@
 - [Repository settings and checklist per batch](EN-repo-settings)
 - [Runbook](EN-runbook)
 - [Screenshot mode](EN-screenshot-mode)
+- [Screenshots](EN-screenshots)
 - [Secrets and variables](EN-secrets)
 - [Setup guide for LineFM Studios](EN-setup-guide)
 - [Store listings](EN-store-listings)
@@ -77,6 +80,7 @@
 - [Licences of third-party components (libmpv, FFmpeg and others)](EN-third-party-licenses)
 - [Threat model](EN-threat-model)
 - [Web share images](EN-web-images)
+- [Web quality: PageSpeed, Seobility, WebsiteScorer](EN-web-quality)
 
 **Entscheidungen (ADR)**
 
